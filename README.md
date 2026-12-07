@@ -80,7 +80,7 @@ Revision/Addition Description and Link: *TBD*
 
 Initial Description and Link: Initial Description and Link: Explores income, poverty, and commuting patterns across New York City using dplyr and ggplot2 — [bikash_b_income_poverty_NYC.qmd](vignettes/bikash_b_income_poverty_NYC.qmd)
 
-Revision/Addition Description and Link: *TBD*
+Revision/Addition Description and Link: Extended Supriya P.'s Bad Drivers vignette with if_any(), if_all(), case_when(), grouped summaries, and a premium-category boxplot. Pull Request: To be added.
 
 ### Cecilia D
 
@@ -92,7 +92,7 @@ Revision/Addition Description and Link: *TBD*
 
 Initial Description and Link: Exploring diamond prices using dplyr and ggplot2, including grouping, summarization, and visualization by cut and carat size — [chanice_m_diamond_prices.qmd](vignettes/chanice_m_diamond_prices.qmd)
 
-Revision/Addition Description and Link: *TBD*
+Revision/Addition Description and Link: Zaina Hassan Edit: exploring how cut, clarity, and color relate to the price of approximately one carat diamonds. [Edited Vignette](https://github.com/zxinah/FALL2026TIDYVERSE/blob/main/vignettes/chanice_m_diamond_prices.qmd)
 
 ### Christine L
 
@@ -122,9 +122,7 @@ Revision/Addition Description and Link: *TBD*
 
 Initial Description and Link: Exploring N64 genres with filter(), count(), and arrange() — [dillon_l_n64_genres.qmd](vignettes/dillon_l_n64_genres.qmd)
 
-Initial Description and Link: *TBD*
-
-Revision/Addition Description and Link: *TBD*
+Revision/Addition Description and Link: Extended's Dillon's vignette with more `dplyr` functions to answer which N64 genres sold the most games with `group_by()`, `summarise()`, and `slice_max()` examples. [PR #30](https://github.com/acatlin/FALL2026TIDYVERSE/pull/30)
 
 ### Dylan D
 
@@ -142,13 +140,13 @@ Revision/Addition Description and Link: *TBD*
 
 Initial Description and Link: Exploring Electricity Mix Data with Tidyverse [ellie_w_tidyr_energy_mix.qmd](vignettes/ellie_w_tidyr_energy_mix.qmd)
 
-Revision/Addition Description and Link: *TBD*
+Revision/Addition Description and Link: https://github.com/acatlin/FALL2026TIDYVERSE/pull/32
 
 ### Enrique D
 
 Initial Description and Link: *TBD*
 
-Revision/Addition Description and Link: *TBD*
+Revision/Addition Description and Link: I have tried add a few lines in Jocelyn's qmd file. Just in case I have also uploaded a new file with her code and what I have added
 
 ### Esra D
 
@@ -168,7 +166,7 @@ Revision/Addition Description and Link: *TBD*
 
 Initial Description and Link: Data Science: Into the Tidyverse. An exploration of the tidyverse using Marvel Comic Data. [Jocelyn_S_IntoTheTidyverse.qmd](vignettes/Jocelyn_S_IntoTheTidyverse.qmd)
 
-Revision/Addition Description and Link: *TBD*
+Revision/Addition Description and Link: I extended Chanice's original work by adding a comparison of diamonds of similar carat, clarity and color with filter() [chanice_m_diamond_prices.qmd](https://github.com/acatlin/FALL2026TIDYVERSE/blob/main/vignettes/chanice_m_diamond_prices.qmd)
 
 ### Johnny M
 
@@ -208,6 +206,8 @@ Revision/Addition Description and Link: *TBD*
 
 Initial Description and Link: `fct_lump_n()`, `fct_collapse()`, and other forcats functions on the NYC Dog Licensing dataset — [kevin_v_forcats_nyc_dogs.qmd](vignettes/kevin_v_forcats_nyc_dogs.qmd)
 
+   Revision/Addition Description and Link: Added points per shot, a Knicks vs. NBA comparison, and a player shot-mix breakdown (`pivot_wider()`, `pivot_longer()`) to Kailot H's Knicks shot-chart vignette — [PR #29](https://github.com/acatlin/FALL2026TIDYVERSE/pull/29)
+   
 Revision/Addition Description and Link: *TBD*
 
 ### Lakeranie B
@@ -216,7 +216,11 @@ Initial Description and Link: This project explores flight delays at JFK, LaGuar
 
 [View My NYC Flight Delays Vignette](vignettes/Lakeranie_b_flight_delays.qmd)
 
-Revision/Addition Description and Link: *TBD*
+Revision/Addition Description and Link: I extended Ellie Wilser's Electricity Mix Data vignette by analyzing how solar and wind electricity generation shares changed across five countries. Using Tidyverse functions such as filter(), mutate(), group_by(), summarise(), and pivot_wider(), I added a comparison of renewable electricity trends between 2000 and 2023, along with a line graph showing changes over time.
+
+[View My Electricity Mix Extension](vignettes/ellie_w_tidyr_energy_mix.qmd)
+
+
 
 ### Lionel D
 
@@ -287,6 +291,7 @@ Initial Description and Link: *TBD*
 Revision/Addition Description and Link: *TBD*
 
 ### Shanice S
+Initial Description and Link: Using the 2019 NYC Subway Rider Survey dataset, my vignette utilizes the tidyverse packages to read a CSV, mutate date-times, and extract list values from over 10K records of historical data. [Vignette](vignettes/shanice_s_subwayrider.qmd)
 
 Initial Description and Link: *TBD*
 
@@ -307,10 +312,11 @@ Initial Description and Link: *TBD*
 Revision/Addition Description and Link: *TBD*
 
 ### Tenzin T
+Initial Description and Link:This vignette demonstrates the implementation of Tidyverse packages to explore MTA Subway Hourly Ridership data for December 2024.[Tenzin_T_MTA_subway_ridership.qmd](vignettes/Tenzin_T_MTA_subway_ridership.qmd)
 
 Initial Description and Link: *TBD*
 
-Revision/Addition Description and Link: *TBD*
+Revision/Addition Description and Link: I extended Lakeranie's original Flight Delay vignette by adding two analyses:flight delay percentages by day of the week and the distribution of early, on-time, and delayed departures. I also added visualizations to present and compare the results.-[PR#33] (https://github.com/acatlin/FALL2026TIDYVERSE/pull/33)
 
 ### Ummay R
 
@@ -342,6 +348,7 @@ Revision/Addition Description and Link: *TBD*
 
 ### Zaina H
 
+Revision/Addition Description and Link: Extended Zaina H's Netflix vignette with an example of separate_longer_delim() to separate multiple directors into individual rows — [PR #28](https://github.com/acatlin/FALL2026TIDYVERSE/pull/28)
 Initial Description and Link: Using a Netflix movies and TV shows dataset to demonstrate how TidyVerse functions can be used to clean and organize data, focused on separating genres into individual rows, counting the most common categories, and visualizing the results. [zaina_h_netflixgenres.qmd](vignettes/zaina_h_netflixgenres.qmd)
 
 Revision/Addition Description and Link: *TBD*
